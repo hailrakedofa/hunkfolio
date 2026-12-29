@@ -1,0 +1,22 @@
+diff --git a/src/search.js b/src/search.js
+index 1234567..2468ace 100644
+--- a/src/search.js
++++ b/src/search.js
+@@ -3,3 +3,4 @@ function score(title, query) {
+   const text = title.toLowerCase();
++  if (text === query) return 10;
+   return text.startsWith(query) ? 3 : 0;
+ }
+@@ -34,3 +35,3 @@ function resultLimit(query) {
+-  if (query.length < 3) return 5;
++  if (query.length < 3) return 20;
+   return 50;
+ }
+diff --git a/ui/search.css b/ui/search.css
+index 3456789..456789a 100644
+--- a/ui/search.css
++++ b/ui/search.css
+@@ -12,2 +12,3 @@ .match {
+   font-weight: 600;
++  text-decoration: underline;
+ }
