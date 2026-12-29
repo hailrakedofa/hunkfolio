@@ -1,0 +1,11 @@
+{
+  "name": "hunkfolio",
+  "version": "0.2.1",
+  "private": true,
+  "license": "MIT",
+  "type": "commonjs",
+  "description": "An offline, hunk-level notebook for repeat code review",
+  "scripts": {
+    "test": "node --test tests/core.test.cjs"
+  }
+}
